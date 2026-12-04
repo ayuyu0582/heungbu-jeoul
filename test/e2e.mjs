@@ -1,4 +1,4 @@
-// 자동 점검: node heungbu/test/e2e.mjs [가로] [세로] [사진 폴더] [화질 high|low|auto]
+// 자동 점검: node test/e2e.mjs [가로] [세로] [사진 폴더] [화질 high|low|auto]
 // 첫 화면부터 8번 화면과 끝 화면까지 넘겨 보고, 콘솔 오류가 없는지 봐요. (먼저 npm run build && npm run preview)
 import { chromium } from 'playwright'
 const [w = '390', h = '844', shots = '', q = 'high'] = process.argv.slice(2)
@@ -13,7 +13,7 @@ const check = (ok, msg) => { if (!ok) errs.push('CHECK ' + msg) }
 const state = () => page.evaluate(() => ({ ...window.__heungbu.S, needle: window.__heungbu.needle.v }))
 const settle = (ms = 2500) => page.waitForTimeout(ms)
 
-await page.goto(`http://localhost:4173/heungbu/?q=${q}`, T)
+await page.goto(`http://localhost:4173/?q=${q}`, T)
 await page.waitForSelector('#start', T)
 await page.waitForSelector('#boot', { state: 'detached', ...T })
 await settle(3500)
