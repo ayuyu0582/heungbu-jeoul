@@ -9,18 +9,6 @@
 - 틀려도 점수를 깎지 않아요. 도움말을 보고 다시 골라요.
 - 설치나 로그인 없이 주소만 열면 돼요.
 
-<img src="screenshots/wide.jpg" alt="컴퓨터에서 본 화면" width="760">
-
-## 화면 사진
-
-| 첫 화면 | 1 쌀 무게 재기 | 2 쌀 나눠 주기 | 3 물 붓기 | 4 물 들이 재기 |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="screenshots/0-title.jpg" width="150"> | <img src="screenshots/1-weigh.jpg" width="150"> | <img src="screenshots/2-share.jpg" width="150"> | <img src="screenshots/3-pour.jpg" width="150"> | <img src="screenshots/4-measure.jpg" width="150"> |
-
-| 5 국 끓이기 | 6 어림하기 | 7 틀린 단위 찾기 | 8 바로 쓰기 | 끝 화면 |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="screenshots/5-cook.jpg" width="150"> | <img src="screenshots/6-guess.jpg" width="150"> | <img src="screenshots/7-wrong.jpg" width="150"> | <img src="screenshots/8-fix.jpg" width="150"> | <img src="screenshots/9-end.jpg" width="150"> |
-
 ## 진행
 
 첫 화면 → 화면 1~8 → 끝 화면. 화면마다 문제가 3~5개 있고, 모두 풀면 다음 화면으로 넘어가요.
