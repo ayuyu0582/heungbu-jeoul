@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#F4E8CF" />
+    <meta name="description" content="흥부네 저울 — 쌀 무게 재기 장면을 영화처럼 보는 30초 영상" />
+    <meta name="author" content="Uyu" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='34' r='26' fill='%23fffaf0' stroke='%233a2a1c' stroke-width='5'/%3E%3Cpath d='M32 34 L46 20' stroke='%23d8452e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <title>흥부네 저울 — 쌀 무게 재기 (영상)</title>
+  </head>
+  <body>
+    <div id="cine">
+      <canvas id="gl"></canvas>
+      <div id="fade"></div>
+      <div id="say" aria-live="polite"></div>
+      <p id="credit">만든 사람 Uyu</p>
+      <div id="bar"><i></i></div>
+      <button id="again" class="btn big" type="button" hidden>다시 보기</button>
+    </div>
+    <div id="boot"><p>흥부네 마당으로 가는 중…</p></div>
+    <script type="module" src="./src/cinema.js"></script>
+  </body>
+</html>

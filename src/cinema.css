@@ -1,0 +1,12 @@
+/* 영상용 화면 (cinema.html): 조작 없이 카메라만 움직여요. 글자 모양은 style.css 의 #say 를 그대로 써요. */
+#cine { position: fixed; inset: 0; overflow: hidden; background: #8fc7ea; }
+#cine #gl { cursor: default; }
+#cine #say { bottom: 7%; opacity: 0; font-size: clamp(1.7rem, 6.2vmin, 4.2rem); padding: 0 4%; }
+#fade { position: absolute; inset: 0; background: var(--paper); opacity: 0; pointer-events: none; }
+#credit { position: absolute; right: 2.2%; top: 3%; font-weight: 800; font-size: clamp(1.1rem, 3.6vmin, 2.4rem); color: #000;
+  -webkit-text-stroke: 0.3em #fff; paint-order: stroke fill; stroke-linejoin: round; opacity: 0; pointer-events: none; }
+#bar { position: absolute; left: 0; right: 0; bottom: 0; height: 0.3rem; background: rgba(58, 42, 28, 0.25); }
+#bar i { display: block; height: 100%; width: 0; background: #ffd24a; }
+#again { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+#again[hidden] { display: none; }
+.film #bar, .film #again { display: none; }
